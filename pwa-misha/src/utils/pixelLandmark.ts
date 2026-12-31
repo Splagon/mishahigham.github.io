@@ -4,25 +4,25 @@ type RGB = [number, number, number];
 type LandmarkPalette = { outline: RGB; paper: RGB; accents: RGB[]; shadow: RGB; tape: RGB; highlight: RGB };
 
 const SPRITES: Record<LandmarkKind, string[]> = {
-  home: ["..########..", ".#aaaaaaaa#.", "#aaaaaaaaaa#", "#aabbbbaaaa#", "#aabbbbaaaa#", "#aaaaaaaaaa#", "#aaccaaaaaa#", ".#aaaaaaa#..", "..########.."],
-  garden: ["....b....", "...bbb...", "..ababb..", "...b.....", ".a.b.b.a..", "..ababa...", ".#aaaaa#..", "..#####...", "...#.#...."],
-  studio: ["..########..", ".#aaaaaaaa#.", "#aabbbbbbaa#", "#aabcccbaa#", "#aabcccbaa#", "#aabbbbbbaa#", "#aaaaaaaaaa#", ".#aaa##aaa#.", "..########.."],
-  "launch-yard": ["...##d##...", "..#aaaaa#..", ".#aaabbbaa#.", "#aaaaa#aaaa#", "#aaaaa#aaaa#", ".#aaa###aa#.", "..#aaaaa#...", "...#ccc#....", "....#c#....."],
-  workshop: ["..########..", ".#aaaaaaaa#.", "#aabbbbbbaa#", "#aabb##bbaa#", "#aaa#cc#aaa#", "#aaa#cc#aaa#", ".#aaaaaaa#..", "..##a##a##...", "...#ccc#....."],
-  radio: [".....d.....", "....#a#....", "...#aba#...", "..#a###a#..", "...#a#a....", "....#a.....", "...#aaa#....", "..#aaaaa#...", ".#########.."],
-  station: ["..########..", ".#aaaaaaaa#.", "#aabbbbbbaa#", "#aabbbbbbaa#", "#aaaaaaaaaa#", "..#aaa#aaa#..", "..#aaa#aaa#..", ".##########..", "...#....#...."],
-  library: ["..##....##..", ".#aaaa..aaaa#.", "#aabbaa.aabb#", "#aabbaa.aabb#", "#aabbaa.aabb#", "#aabbaa.aabb#", ".#aaaa..aaaa#.", "..##a..a##...", "....#..#......"],
-  "post-office": ["..########..", ".#aaaaaaaa#.", "#aaaaaaaaaa#", "#aabbbbbaaa#", "#aa#bbbb#aa#", "#aaa#bb#aaa#", "#aaaa##aaaa#", ".#aaaaaaaa#.", "..########.."],
-  school: ["....d....", "...#a#...", "..#####..", ".#aaaaa#.", "#aabbbbaa#", "#aaccbbaa#", "#aa###aa#.", "#aa###aa#.", ".#aaaaaa#.", "..#a##a#..", "...#..#..."],
-  stadium: ["..d.......d..", "...#.....#...", "..###########..", ".#aaaaaaaaaaa#.", "#aabbccddbbbaa#", "#abccddbbccdaa#", "#aa#########aa#", ".#aaaaaaaaaaa#.", "..#aaaaaaaaa#..", "...#########..."],
-  office: ["...#######...", "..#aaaaaaa#..", ".#abbcbbaa#.", ".#acbdcbaa#.", ".#abdcabaa#.", ".#acbabca#.", ".#aaaaaaa#.", "..#a###a#..", "...#...#..."],
-  hat: ["...bbbbb...", "..#aaaaa#..", ".#aaaaaaa#.", "############", "...#.#.#...."],
-  cog: ["...##.##...", "..#aaaaa#..", ".#aabbbbaa#.", "#aabaaaaab#", "#bba###aab#", "#aab###bba#", "#abaaaaaba#", ".#aabbbba#..", "..#aaaaa#...", "...##.##...."],
-  penguin: ["....#d....", "...#bbb...", "..#bbabb#..", ".#bbbabbb#.", "#bbbbaaabb#", "#bbbbaaabb#", "#bbbbabbbb#", ".#bbbabbb#..", "..#ddddd#...", "...#...#...."],
-  football: ["....###....", "..##aaa##..", ".#aabbbbaa#.", "#aabaaaabaa#", "#abaaaabaaa#", "#aaabaaaab#.", ".#aabbbbaa#.", "..##aaa##...", "....###...."],
-  robot: ["....#d....", "....#a....", "..#######..", ".#abaaaaba#.", "#abbaabbba#", "#abaaaaaba#", "#abbbabbba#", ".#aaaaaaa#..", "..#a###a#...", "..#.....#..."],
-  music: [".......#...", ".......#...", ".......#...", "..#####a...", ".#aaaaaa#..", ".#aaaaaa#..", ".#aaaaaa#..", "..#aaa##...", "..#b#b#....", ".#bb#bb#..."],
-  dinghy: ["........#........", ".......#a#........", ".....#aa##c#.....", "....#aaa##cc#....", "...#aaaa##ccc#...", "..#aaaaa##cccc#..", ".#aaaaaa##ccccc#.", "..#aaaaa##cccc#..", "...#aaaa##ccc#...", "....#aaa#cc##....", "......#b#........", "..#############..", ".#aaaaaaaaaaaaa#.", "..#abbbbbbbbba#..", "...############.."],
+  home: ["......###......", ".....#aaa#.....", "....#aaaaa#....", "...#bbbbbbb#...", "..#bbbbbbbbb#..", ".#bbbbbbbbbbb#.", "#aaaaaaaaaaaaa#", "#aa#aaaaaaa#aa#", "#aa#aaaaaaa#aa#", "#aaaaa###aaaaa#", ".#############.", "..#a#######a#.."],
+  garden: [".......#.......", "......#b#......", ".....#bbb#.....", "....#bbabb#....", "...#bbbbbbb#...", "..#bbbbbbbbb#..", "...#bbbbbbb#...", "......#a#......", "...b..#a#..b...", "..bb..#a#..bb..", "......#a#......", ".....#aaa#.....", "....#aaaaa#....", "...#########..."],
+  studio: ["......#......", ".....#a#.....", "....#aaa#....", "...#aaaaa#...", "..#aaaaaaa#..", "..#aabaaa#..", "..#aaaaaaa#..", "...#aaaaa#...", "....#aaa#....", ".....#a#.....", "....#a#a#....", "...#a#...#a#...", "..#a#.....#a#.."],
+  "launch-yard": [".......#.......", "......#a#......", ".....#aaa#.....", "....#aaaaa#....", "...#aaabbbaa#...", "..#a#aaaaa#a#..", "..#a#aaaaa#a#..", "...#aaaaaaa#...", "....#aaaaa#....", ".....#aaa#.....", ".....#b#b#.....", "....#bb#bb#....", "......#b#......", "...#########...", "..#############.."],
+  workshop: ["..#############..", ".#aaaaaaaaaaaaa#.", "#aaaaaaaaaaaaaaa#", "#a#aaaaaaaaa#a#a#", "#a#aaaaaaaaa#a#a#", "#aaaaaaaaaaaaaaa#", ".#aaaaaaaaaaaaa#.", "..#############..", "....#a#####a#....", "....#a#...#a#...."],
+  radio: ["..#b#.......#b#..", "...#a#.....#a#...", "....#b#...#b#....", ".....#a#.#a#.....", "......#a#a#......", ".......#a#.......", "......#aaa#......", ".....#aaaaa#.....", "....#aaaaaaa#....", "...#aaaaaaaaa#...", "..#############.."],
+  station: ["...###########...", "..#aaaaaaaaaaa#..", ".#a#aaaaaaaaa#a#.", "#aa#aaaaaaaaa#aa#", "#aaaaaaaaaaaaaaa#", "#aaa##aaaaa##aaa#", "#aaa##aaaaa##aaa#", ".#aaaaaaaaaaaaa#.", "..#aaaaaaaaaaa#..", "...#a#.....#a#...", "...###.....###..."],
+  library: [".......#.......", "......#a#......", ".....#aaa#.....", "....#aaaaa#....", "...#aaaaaaa#...", "..#aaaaaaaaa#..", ".#aaaaaaaaaaa#.", "#aaaaaa#aaaaaa#", "#aaa#aa#aa#aaa#", ".#aaa#a#a#aaa#.", "..#aaa#a#aaa#..", "...#########..."],
+  "post-office": ["......###......", ".....#aaa#.....", "...##aaaaa##...", "..#aaaaaaaaa#..", ".#aaaaaaaaaaa#.", "#aaaa#bbbbb#aaaa#", "#aaaaaaaaaaaaaaa#", ".#aaaaaaaaaaa#.", "..#aaaaaaaaa#..", "...#########...", "......#a#......", "......#a#......", "....#######...."],
+  school: [".......d.......", "......#a#......", ".....#aaa#.....", "....#######....", "...#aaaaaaaaa#...", "..#aaaaaaaaaaa#..", ".#aa#aaaaa#aa#.", "#aaa#aaaaa#aaa#", "#aaaaaaaaaaaaa#", "#aaaaa###aaaaa#", ".#############.", "..#a#######a#.."],
+  stadium: ["...#d.........#d...", "...#a#.......#a#...", "..#aaaaaaaaaaaaa#..", ".#aaaaabbbbbbaaaa#.", "#aaaabbcccccbbaaa#", "#aaaabcccccccbaaa#", "#aaaabbcccccbbaaa#", ".#aaaaabbbbbbaaaa#.", "..#aaaaaaaaaaaaa#..", "...#aaaaaaaaaaa#...", "....###########...."],
+  office: ["......###......", ".....#aaa#.....", ".....#aaa#.....", "....#aaaaa#....", "....#aaaaa#....", "...#aaaaaaa#...", "...#aaaaaaa#...", "..#aaaaaaaaa#..", "..#aaaaaaaaa#..", ".#aaaaaaaaaaa#.", ".#aaaaaaaaaaa#.", "#aaaaaaaaaaaaa#", "#aaaaa###aaaaa#", ".#############."],
+  hat: [".......####.......", "......#bbbb#......", ".....#bbbbbb#.....", "....#aaaaaaaa#....", "...#aaaaaaaaaa#...", "..##############.."],
+  cog: ["....###...###....", "...#aaa#.#aaa#...", "..#aaaaa#aaaaa#..", ".##aaaaaaaaaaa##.", "#aaaaa#####aaaaa#", "#aaaa#bbbbb#aaaa#", "#aaa#bbbbb#aaa#", "#aaaa#bbbbb#aaaa#", "#aaaaa#####aaaaa#", ".##aaaaaaaaaaa##.", "..#aaaaa#aaaaa#..", "...#aaa#.#aaa#...", "....###...###...."],
+  penguin: [".......#d.......", "......#bbb#......", ".....#bbbbb#.....", "....#bbbbbbb#....", "...#bbbbaabbb#...", "..#bbbbbaabbbb#..", ".#bbbbbaabbbbb#.", "#bbbbbbabbbbbb#", "#bbbbbbabbbbbb#", ".#bbbbbbbbbbb#.", "..#bbbbbbbbb#..", "...#bbbbbbb#...", "..##bb###bb##..", ".###.......###."],
+  football: [".......#####.......", ".....##aaaaa##.....", "....#aaabbbbaa#....", "...#aaab#bbaaa#...", "..#aabb##bbbbaa#..", ".#aabbbbaabbbbaa#.", "#aaaabbbbbbbaaaa#", "#aaabbb#bbbbbbaa#", "#aaaabbbbbbbaaaa#", ".#aabbbbaabbbbaa#.", "..#aaa##aaaaa#..", "...#aaaaaaa#...", "....#aaaaa#....", ".....##aaa##.....", ".......#####......."],
+  robot: [".......#.......", ".......a.......", ".....#######...", "....#aaaaaaaaa#....", "...#aa#aaaaa#aa#...", "...#aaaaaaaaaaa#...", "...#aaabaaaabaa#...", "....#aaaaaaaaa#....", "..##aaaaaaaaaaa##..", "..#aaaaaaaaaaaaa#..", "..#aaaaa###aaaaa#..", "....#a#...#a#....", "...#a#.....#a#..."],
+  music: ["....#####....", "....#aaa#....", "....#aaa#....", "....#aaa#....", "....#####....", ".......#......", ".......#......", "...#########..", "...#aaaaaaa#..", "...#aaaaaaa#..", ".##bbbb#bbbb##.", "#bbbbbb#bbbbbb#", ".##bbbb#bbbb##."],
+  dinghy: [".........#.........", "........#a#........", ".......#aaa#.......", "......#aaaaa#......", ".....#aaaaaaa#.....", "....#aaaaaaaaa#....", "...#aaaaaaaaaaa#...", "..#aaaaaaaaaaaaa#..", ".#################.", ".......#a#.......", "......#bbb#......", "....#bbbbbbb#....", "...#aaaaaaaaa#...", "..#aaaaaaaaaaa#..", "...#############..."],
 };
 
 const PALETTES: LandmarkPalette[] = [
@@ -103,11 +103,11 @@ function paintSpriteRim(data: Uint8ClampedArray, gridSize: number, left: number,
 
 function paintBooks(data: Uint8ClampedArray, gridSize: number, left: number, top: number, size: number, palette: LandmarkPalette, opacity: number): void {
   const bookWidth = Math.max(1, Math.floor(size * 0.1));
-  const bookHeight = Math.max(2, Math.floor(size * 0.32));
+  const bookHeight = Math.max(2, Math.floor(size * 0.2));
   const gap = 1;
   const bookCount = 4;
   const shelfLeft = left + Math.floor((size - (bookWidth * bookCount + gap * (bookCount - 1))) / 2);
-  const shelfTop = top + Math.floor(size * 0.56);
+  const shelfTop = top + Math.floor(size * 0.66);
   for (let book = 0; book < bookCount; book += 1) {
     const colour = palette.accents[book % palette.accents.length];
     for (let y = 0; y < bookHeight; y += 1) {
@@ -137,25 +137,25 @@ type DetailColour = "outline" | "paper" | "highlight" | "accent0" | "accent1" | 
 type LandmarkPatch = [x: number, y: number, width: number, height: number, colour: DetailColour];
 
 const LANDMARK_DETAILS: Partial<Record<LandmarkKind, LandmarkPatch[]>> = {
-  home: [[.24, .52, .15, .14, "accent1"], [.62, .52, .15, .14, "accent0"], [.43, .68, .16, .27, "outline"]],
-  garden: [[.44, .16, .12, .14, "accent2"], [.17, .43, .15, .12, "accent0"], [.68, .43, .15, .12, "accent1"], [.35, .74, .3, .13, "accent3"]],
-  studio: [[.22, .28, .18, .18, "accent0"], [.59, .28, .18, .18, "accent1"], [.46, .57, .08, .3, "outline"], [.33, .54, .34, .06, "accent2"]],
-  "launch-yard": [[.43, .73, .14, .14, "accent2"], [.25, .88, .5, .06, "outline"]],
-  workshop: [[.26, .32, .13, .2, "accent1"], [.61, .31, .13, .2, "accent0"], [.44, .62, .12, .28, "outline"]],
-  radio: [[.46, .15, .08, .42, "accent1"], [.26, .25, .1, .09, "accent0"], [.64, .25, .1, .09, "accent2"], [.36, .4, .08, .08, "accent3"], [.56, .4, .08, .08, "accent3"]],
-  station: [[.42, .24, .16, .16, "accent2"], [.22, .52, .16, .25, "accent0"], [.62, .52, .16, .25, "accent1"], [.15, .84, .7, .06, "outline"]],
-  library: [[.18, .35, .64, .06, "outline"], [.18, .68, .64, .06, "outline"], [.23, .38, .1, .26, "accent0"], [.38, .4, .1, .24, "accent1"], [.54, .37, .1, .27, "accent2"], [.69, .42, .1, .22, "accent3"]],
-  "post-office": [[.25, .48, .5, .16, "accent1"], [.35, .52, .3, .05, "highlight"], [.45, .69, .12, .24, "outline"]],
-  school: [[.43, .2, .14, .14, "accent2"], [.25, .48, .15, .14, "accent1"], [.6, .48, .15, .14, "accent0"], [.43, .67, .15, .28, "outline"]],
-  stadium: [[.25, .43, .5, .32, "accent1"], [.48, .45, .04, .28, "highlight"], [.31, .56, .1, .07, "highlight"], [.59, .56, .1, .07, "highlight"]],
-  office: [[.22, .2, .13, .1, "accent0"], [.43, .2, .13, .1, "accent1"], [.64, .2, .13, .1, "accent2"], [.22, .37, .13, .1, "accent1"], [.43, .37, .13, .1, "accent2"], [.64, .37, .13, .1, "accent3"], [.22, .54, .13, .1, "accent2"], [.43, .54, .13, .1, "accent3"], [.64, .54, .13, .1, "accent0"], [.43, .84, .16, .12, "outline"]],
-  hat: [[.24, .52, .52, .08, "accent2"], [.46, .26, .08, .08, "highlight"]],
-  cog: [[.38, .38, .24, .24, "outline"], [.46, .46, .08, .08, "paper"]],
-  penguin: [[.34, .28, .07, .07, "highlight"], [.61, .28, .07, .07, "highlight"], [.46, .4, .12, .1, "accent2"], [.26, .81, .2, .08, "accent2"], [.57, .81, .2, .08, "accent2"]],
-  football: [[.44, .42, .12, .12, "outline"], [.3, .31, .08, .07, "outline"], [.63, .31, .08, .07, "outline"], [.3, .64, .08, .07, "outline"], [.63, .64, .08, .07, "outline"]],
-  robot: [[.29, .34, .14, .13, "accent1"], [.58, .34, .14, .13, "accent0"], [.38, .58, .25, .07, "outline"], [.45, .73, .1, .1, "accent2"]],
-  music: [[.24, .69, .18, .13, "accent0"], [.68, .58, .16, .13, "accent1"], [.41, .28, .06, .42, "outline"], [.74, .22, .06, .38, "outline"]],
-  dinghy: [[.43, .48, .14, .1, "accent2"], [.2, .82, .6, .07, "outline"], [.46, .85, .1, .08, "accent1"]],
+  home: [[.2, .58, .15, .14, "accent1"], [.65, .58, .15, .14, "accent0"], [.42, .72, .16, .24, "outline"]],
+  garden: [[.43, .22, .14, .14, "accent2"], [.19, .59, .18, .1, "accent0"], [.63, .59, .18, .1, "accent1"], [.35, .8, .3, .12, "accent3"]],
+  studio: [[.45, .34, .1, .1, "accent2"], [.34, .49, .32, .06, "accent1"], [.4, .69, .2, .06, "accent0"]],
+  "launch-yard": [[.42, .42, .16, .16, "accent1"], [.32, .7, .36, .1, "accent2"], [.25, .88, .5, .06, "outline"]],
+  workshop: [[.38, .22, .24, .08, "accent2"], [.28, .47, .14, .1, "accent0"], [.58, .47, .14, .1, "accent1"], [.44, .68, .12, .1, "outline"]],
+  radio: [[.45, .16, .1, .12, "accent2"], [.32, .36, .08, .08, "accent0"], [.6, .36, .08, .08, "accent1"], [.4, .72, .2, .08, "accent3"]],
+  station: [[.36, .32, .28, .16, "accent2"], [.2, .55, .16, .14, "accent0"], [.64, .55, .16, .14, "accent1"], [.19, .81, .14, .11, "outline"], [.67, .81, .14, .11, "outline"]],
+  library: [[.47, .17, .06, .68, "outline"], [.18, .4, .24, .05, "accent0"], [.2, .57, .22, .05, "accent1"], [.58, .4, .22, .05, "accent2"], [.59, .57, .22, .05, "accent3"]],
+  "post-office": [[.42, .38, .16, .07, "accent2"], [.29, .55, .42, .08, "outline"], [.47, .82, .08, .1, "outline"]],
+  school: [[.43, .18, .14, .12, "accent2"], [.17, .53, .18, .14, "accent0"], [.65, .53, .18, .14, "accent1"], [.43, .72, .15, .24, "outline"]],
+  stadium: [[.16, .36, .68, .42, "accent1"], [.35, .43, .3, .28, "accent0"], [.48, .43, .04, .28, "highlight"], [.38, .56, .24, .04, "highlight"]],
+  office: [[.39, .1, .22, .08, "accent3"], [.25, .28, .12, .08, "accent0"], [.45, .28, .12, .08, "accent1"], [.65, .28, .12, .08, "accent2"], [.25, .44, .12, .08, "accent1"], [.45, .44, .12, .08, "accent2"], [.65, .44, .12, .08, "accent3"], [.25, .6, .12, .08, "accent2"], [.45, .6, .12, .08, "accent3"], [.65, .6, .12, .08, "accent0"], [.42, .82, .16, .14, "outline"]],
+  hat: [[.25, .59, .5, .08, "accent2"], [.42, .3, .16, .1, "highlight"]],
+  cog: [[.4, .4, .2, .2, "outline"], [.46, .46, .08, .08, "paper"]],
+  penguin: [[.39, .27, .07, .07, "highlight"], [.58, .27, .07, .07, "highlight"], [.45, .39, .14, .1, "accent2"], [.27, .84, .2, .07, "accent2"], [.56, .84, .2, .07, "accent2"]],
+  football: [[.42, .4, .16, .16, "outline"], [.28, .28, .12, .08, "outline"], [.61, .28, .12, .08, "outline"], [.23, .51, .12, .08, "outline"], [.65, .51, .12, .08, "outline"], [.28, .68, .12, .08, "outline"], [.61, .68, .12, .08, "outline"]],
+  robot: [[.27, .35, .16, .14, "accent1"], [.57, .35, .16, .14, "accent0"], [.38, .59, .24, .07, "outline"], [.45, .76, .1, .1, "accent2"]],
+  music: [[.2, .78, .2, .12, "accent0"], [.61, .78, .2, .12, "accent1"], [.34, .16, .08, .58, "outline"], [.72, .16, .08, .58, "outline"], [.34, .22, .46, .1, "accent2"]],
+  dinghy: [[.47, .06, .06, .83, "outline"], [.2, .2, .25, .5, "accent0"], [.52, .28, .29, .4, "accent1"], [.16, .82, .68, .08, "outline"], [.28, .88, .44, .06, "accent2"]],
 };
 
 function getDetailPalette(palette: LandmarkPalette): Record<DetailColour, RGB> {

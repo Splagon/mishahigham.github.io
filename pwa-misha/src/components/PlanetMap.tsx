@@ -58,7 +58,7 @@ export default function PlanetMap({ selectedPlanet, selectedArea, activePlace, r
         return <div key={planet.id} data-world={planet.id} className={`world-island ${planet.className} ${isActive ? "is-active" : ""}`} style={{ "--world-colour": planet.colour } as CSSProperties} inert={Boolean(selectedPlanet && !isActive)}>
           <div className="world-cutout">
             <WorldArtwork planetId={planet.id} areas={planet.areas} defaultIcon={planet.defaultIcon} depth={depth} scale={isActive ? camera.scale : 1} generation={generations[planet.id]} />
-            {planet.areas.map((district) => <AreaScene key={district.id} area={district} open={area?.id === district.id} available={isActive && !area} contentOpen={Boolean(place)} onEnter={() => onEnterArea(district)} onExplore={onExplore} />)}
+            {planet.areas.map((district) => <AreaScene key={district.id} area={district} open={area?.id === district.id} available={isActive && !area} contentOpen={Boolean(place)} activePlaceId={area?.id === district.id ? place?.id ?? null : null} onEnter={() => onEnterArea(district)} onExplore={onExplore} />)}
           </div>
           <button className="planet-entry" aria-label={`Explore ${planet.title}: ${planet.hint}`} aria-expanded={isActive} onClick={() => onOpen(planet.id)} tabIndex={selectedPlanet ? -1 : 0} disabled={Boolean(selectedPlanet)}><span className="planet-whisper">{planet.title}</span></button>
         </div>;
