@@ -1,10 +1,8 @@
-import Experience, {getExperienceKey} from "@types/Experience"
-import { CSharp } from "@types/Skill"
-import footyRushPNG from "@assets/projects/FootyRush.png"
-import greggorfcPNG from "@assets/projects/GFC.png"
-import KclPNG from "@assets/projects/KCL.png"
-import PetraiReport from "../../public/assets/files/PETRAI_Report.pdf"
-import ProjectViewer from "../components/ExperiencesViewer/Projects"
+import type { Experience } from "../types/Experience"
+import { CSharp } from "../types/Skill"
+import footyRushPNG from "@assets/projects/FootyRush.webp?no-inline"
+import greggorfcPNG from "@assets/projects/GFC.webp?no-inline"
+import KclPNG from "@assets/projects/KCL.webp?no-inline"
 
 const TOP_PROJECTS: Experience[] = [
     { name: "Footy Rush",
@@ -29,7 +27,16 @@ const TOP_PROJECTS: Experience[] = [
         //href: PetraiReport,
         start_date: new Date("2023-09-01"),
         end_date: new Date("2024-05-30"),
-        description_short: "A self-trained Natural Language Translator between English and Russian - KCL Final Year Dissertation"    }
+        description_short: "A self-trained Natural Language Translator between English and Russian - KCL Final Year Dissertation"    },
+    { name: "Shared Modules",
+        start_date: new Date("2026-08-01"),
+        end_date: new Date(),
+        current: true,
+        subtitle: "Built as part of my CFG role",
+        description_short: "A shared toolbox and starter templates I built with CFG’s Foundational Solutions team.",
+        description_long: "This was part of my day-to-day work at City Football Group: making reliable building blocks for teams working across football and business services, then helping those teams put them into use.",
+        bullet_point_description: ["Created tested Python packages for APIs and authentication, Azure storage, databases, streaming, file transfer, monitoring and durable workflows.", "Added starter repositories and deployment templates for Function Apps and APIs on AKS and Web Apps; helped move four Core Services apps onto the shared approach.", "Improved a 100k-row upsert into a 30m-row Delta table from over 18 minutes to about one minute, and shared the tools with teams including Enterprise Solutions and NYCFC/Agilitek."]
+    }
 ]
 
 const OTHER_PROJECTS: Experience[] = [
@@ -43,24 +50,6 @@ const OTHER_PROJECTS: Experience[] = [
     }
 ]
 
-const PROJECTS = TOP_PROJECTS.concat(OTHER_PROJECTS)
-
 export function getProjectsInfo() {
-    return PROJECTS
-}
-
-export function getTopProjectsInfo() {
-  return TOP_PROJECTS
-}
-
-export function getOtherProjectsInfo(sortedByDate: boolean = false) {
-    if (sortedByDate) {
-        return OTHER_PROJECTS.sort((a, b) => b.end_date.getTime() - a.end_date.getTime());
-    }
-    return OTHER_PROJECTS
-}
-
-export function getProjectByKey(key: string): Experience {
-    console.log("gpbk", key);
-    return PROJECTS.filter((exp, i) => getExperienceKey(exp) == key)[0]
+    return [...TOP_PROJECTS, ...OTHER_PROJECTS]
 }

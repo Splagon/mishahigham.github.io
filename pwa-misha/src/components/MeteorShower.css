@@ -1,0 +1,9 @@
+.meteor-shower { position: absolute; z-index: 3; inset: 0; overflow: hidden; pointer-events: none; }
+.meteor { position: absolute; width: var(--meteor-size); height: var(--meteor-size); opacity: 0; animation: meteor-flight var(--meteor-duration) cubic-bezier(.18, .55, .35, 1) var(--meteor-delay) both; }
+.meteor img { position: relative; z-index: 1; display: block; width: 100%; height: 100%; object-fit: contain; animation: meteor-burn var(--meteor-duration) ease-out var(--meteor-delay) both; }
+.meteor-tail { position: absolute; right: 50%; top: 50%; width: var(--meteor-tail-length); height: 14px; transform: translateY(-50%) rotate(var(--meteor-angle)); transform-origin: right center; }
+.meteor-tail i { position: absolute; top: 50%; right: var(--voxel-offset); width: var(--voxel-size); height: var(--voxel-size); opacity: var(--voxel-opacity); background: #f5dda0; box-shadow: 0 0 5px #ebcb7b55; transform: translateY(-50%); }
+.meteor-tail i:nth-child(3n) { background: #d9ae62; }
+@keyframes meteor-flight { 0% { opacity: 0; transform: translate3d(0, 0, 0) scale(.65); } 10% { opacity: .95; } 75% { opacity: .9; } 100% { opacity: 0; transform: translate3d(var(--meteor-x), var(--meteor-y), 0) scale(.32); } }
+@keyframes meteor-burn { 0%, 65% { filter: brightness(1.25) drop-shadow(0 0 4px #ffe58c99) drop-shadow(0 0 9px #e9bd6d44); } 86% { filter: brightness(.85) drop-shadow(0 0 3px #ffe58c66); } 100% { filter: brightness(.35) drop-shadow(0 0 0 #ffe58c00); } }
+@media (prefers-reduced-motion: reduce) { .meteor { animation: none; } }

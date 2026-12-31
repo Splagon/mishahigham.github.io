@@ -1,0 +1,356 @@
+{
+  "epoch": {
+    "time": "2026-12-30T10:55:00.000Z",
+    "frame": "date"
+  },
+  "objects": [
+    {
+      "slug": "eso056-115",
+      "name": "Large Magellanic Cloud",
+      "category": "galaxy",
+      "constellation": "Dorado",
+      "epoch_ra_deg": 80.837965,
+      "epoch_dec_deg": -69.730183,
+      "mag": 0.29,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "ngc-292",
+      "name": "Small Magellanic Cloud",
+      "category": "galaxy",
+      "constellation": "Tucana",
+      "epoch_ra_deg": 13.428837,
+      "epoch_dec_deg": -72.680784,
+      "mag": 2.3,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m31",
+      "name": "Andromeda Galaxy",
+      "category": "galaxy",
+      "constellation": "Andromeda",
+      "epoch_ra_deg": 11.05685,
+      "epoch_dec_deg": 41.418152,
+      "mag": 3.44,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m33",
+      "name": "Triangulum Galaxy",
+      "category": "galaxy",
+      "constellation": "Triangulum",
+      "epoch_ra_deg": 23.845701,
+      "epoch_dec_deg": 30.799718,
+      "mag": 5.79,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m81",
+      "name": "Bode's Galaxy",
+      "category": "galaxy",
+      "constellation": "Ursa Major",
+      "epoch_ra_deg": 149.443293,
+      "epoch_dec_deg": 68.936237,
+      "mag": 6.92,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m83",
+      "name": "Southern Pinwheel Galaxy",
+      "category": "galaxy",
+      "constellation": "Hydra",
+      "epoch_ra_deg": 204.637625,
+      "epoch_dec_deg": -30.004084,
+      "mag": 7.21,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "ngc-5128",
+      "name": "Centaurus A",
+      "category": "galaxy",
+      "constellation": "Centaurus",
+      "epoch_ra_deg": 201.764072,
+      "epoch_dec_deg": -43.160666,
+      "mag": 7.22,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "eso356-004",
+      "name": "Fornax Dwarf Spheroidal",
+      "category": "galaxy",
+      "constellation": "Fornax",
+      "epoch_ra_deg": 40.279955,
+      "epoch_dec_deg": -34.332179,
+      "mag": 7.4,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m101",
+      "name": "M101",
+      "category": "galaxy",
+      "constellation": "Ursa Major",
+      "epoch_ra_deg": 211.044855,
+      "epoch_dec_deg": 54.218037,
+      "mag": 7.9,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m32",
+      "name": "M32",
+      "category": "galaxy",
+      "constellation": "Andromeda",
+      "epoch_ra_deg": 11.045995,
+      "epoch_dec_deg": 41.01438,
+      "mag": 8.13,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m110",
+      "name": "M110",
+      "category": "galaxy",
+      "constellation": "Andromeda",
+      "epoch_ra_deg": 10.463025,
+      "epoch_dec_deg": 41.834671,
+      "mag": 8.15,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m94",
+      "name": "M94",
+      "category": "galaxy",
+      "constellation": "Canes Venatici",
+      "epoch_ra_deg": 193.04188,
+      "epoch_dec_deg": 40.972376,
+      "mag": 8.24,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m49",
+      "name": "M49",
+      "category": "galaxy",
+      "constellation": "Virgo",
+      "epoch_ra_deg": 187.790877,
+      "epoch_dec_deg": 7.850101,
+      "mag": 8.28,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m82",
+      "name": "Cigar Galaxy",
+      "category": "galaxy",
+      "constellation": "Ursa Major",
+      "epoch_ra_deg": 149.531085,
+      "epoch_dec_deg": 69.550203,
+      "mag": 8.3,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m51",
+      "name": "Whirlpool Galaxy",
+      "category": "galaxy",
+      "constellation": "Canes Venatici",
+      "epoch_ra_deg": 202.757374,
+      "epoch_dec_deg": 47.054622,
+      "mag": 8.36,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "ngc-2403",
+      "name": "NGC 2403",
+      "category": "galaxy",
+      "constellation": "Camelopardalis",
+      "epoch_ra_deg": 114.867813,
+      "epoch_dec_deg": 65.541386,
+      "mag": 8.43,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "ngc-1316",
+      "name": "Fornax A",
+      "category": "galaxy",
+      "constellation": "Fornax",
+      "epoch_ra_deg": 50.934361,
+      "epoch_dec_deg": -37.111027,
+      "mag": 8.48,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m64",
+      "name": "Black Eye Galaxy",
+      "category": "galaxy",
+      "constellation": "Coma Berenices",
+      "epoch_ra_deg": 194.516273,
+      "epoch_dec_deg": 21.535769,
+      "mag": 8.52,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "ngc-55",
+      "name": "NGC 55",
+      "category": "galaxy",
+      "constellation": "Sculptor",
+      "epoch_ra_deg": 4.065092,
+      "epoch_dec_deg": -39.045404,
+      "mag": 8.54,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m104",
+      "name": "Sombrero Galaxy",
+      "category": "galaxy",
+      "constellation": "Virgo",
+      "epoch_ra_deg": 190.351351,
+      "epoch_dec_deg": -11.772466,
+      "mag": 8.59,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "eso351-030",
+      "name": "Sculptor Dwarf Elliptical",
+      "category": "galaxy",
+      "constellation": "Sculptor",
+      "epoch_ra_deg": 15.36234,
+      "epoch_dec_deg": -33.562371,
+      "mag": 8.6,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m63",
+      "name": "Sunflower Galaxy",
+      "category": "galaxy",
+      "constellation": "Canes Venatici",
+      "epoch_ra_deg": 199.261164,
+      "epoch_dec_deg": 41.885543,
+      "mag": 8.61,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "ngc-300",
+      "name": "NGC 300",
+      "category": "galaxy",
+      "constellation": "Sculptor",
+      "epoch_ra_deg": 14.044839,
+      "epoch_dec_deg": -37.536901,
+      "mag": 8.66,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "ngc-1269",
+      "name": "NGC 1269",
+      "category": "galaxy",
+      "constellation": "Eridanus",
+      "epoch_ra_deg": 49.576868,
+      "epoch_dec_deg": -41.008147,
+      "mag": 8.7,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m60",
+      "name": "M60",
+      "category": "galaxy",
+      "constellation": "Virgo",
+      "epoch_ra_deg": 191.259625,
+      "epoch_dec_deg": 11.4037,
+      "mag": 8.79,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m86",
+      "name": "M86",
+      "category": "galaxy",
+      "constellation": "Virgo",
+      "epoch_ra_deg": 186.893875,
+      "epoch_dec_deg": 12.795585,
+      "mag": 8.86,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "ngc-2903",
+      "name": "NGC 2903",
+      "category": "galaxy",
+      "constellation": "Leo",
+      "epoch_ra_deg": 143.426902,
+      "epoch_dec_deg": 21.380647,
+      "mag": 8.91,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m66",
+      "name": "M66",
+      "category": "galaxy",
+      "constellation": "Leo",
+      "epoch_ra_deg": 170.417229,
+      "epoch_dec_deg": 12.842589,
+      "mag": 8.92,
+      "source": {
+        "id": "openngc"
+      }
+    },
+    {
+      "slug": "m87",
+      "name": "Virgo Galaxy",
+      "category": "galaxy",
+      "constellation": "Virgo",
+      "epoch_ra_deg": 188.050373,
+      "epoch_dec_deg": 12.240824,
+      "mag": 9,
+      "source": {
+        "id": "openngc"
+      }
+    }
+  ]
+}

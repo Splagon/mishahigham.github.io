@@ -1,0 +1,1211 @@
+{
+  "observer": {
+    "lat": 53.5,
+    "lon": -2.25,
+    "elevation_m": 0
+  },
+  "time": "2026-12-30T10:55:00.000Z",
+  "attribution": "Data from SpaceCatalog.org. Each record names its upstream in `source`, with that producer's terms in `source.license`, the acknowledgement it asks for in `source.attribution`, and whether its terms allow commercial use in `source.commercial_use`; those terms govern the record, and citing SpaceCatalog does not discharge them.",
+  "objects": [
+    {
+      "slug": "sun",
+      "name": "Sun",
+      "category": "star",
+      "altitude_deg": 11.58,
+      "azimuth_deg": 162.1,
+      "mag_at_altitude": -25.97,
+      "source": {
+        "id": "curated"
+      },
+      "constellation": null
+    },
+    {
+      "slug": "moon",
+      "name": "Moon",
+      "category": "moon",
+      "altitude_deg": 2.28,
+      "azimuth_deg": 256.92,
+      "mag_at_altitude": -6.91,
+      "source": {
+        "id": "jpl_sats"
+      },
+      "constellation": null
+    },
+    {
+      "slug": "venus",
+      "name": "Venus",
+      "category": "planet",
+      "altitude_deg": 16.84,
+      "azimuth_deg": 210.27,
+      "mag_at_altitude": -4.13,
+      "source": {
+        "id": "curated"
+      },
+      "constellation": null
+    },
+    {
+      "slug": "mercury",
+      "name": "Mercury",
+      "category": "planet",
+      "altitude_deg": 10.15,
+      "azimuth_deg": 163.64,
+      "mag_at_altitude": -0.37,
+      "source": {
+        "id": "curated"
+      },
+      "constellation": null
+    },
+    {
+      "slug": "vega",
+      "name": "Vega",
+      "category": "star",
+      "altitude_deg": 70.37,
+      "azimuth_deg": 130.74,
+      "mag_at_altitude": 0.04,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Lyra"
+    },
+    {
+      "slug": "arcturus",
+      "name": "Arcturus",
+      "category": "star",
+      "altitude_deg": 40.66,
+      "azimuth_deg": 244.03,
+      "mag_at_altitude": 0.06,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Boötes"
+    },
+    {
+      "slug": "altair",
+      "name": "Altair",
+      "category": "star",
+      "altitude_deg": 36.18,
+      "azimuth_deg": 131.65,
+      "mag_at_altitude": 0.9,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Aquila"
+    },
+    {
+      "slug": "capella",
+      "name": "Capella",
+      "category": "star",
+      "altitude_deg": 9.53,
+      "azimuth_deg": 0.51,
+      "mag_at_altitude": 1.05,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Auriga"
+    },
+    {
+      "slug": "deneb",
+      "name": "Deneb",
+      "category": "star",
+      "altitude_deg": 57.1,
+      "azimuth_deg": 83.46,
+      "mag_at_altitude": 1.29,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cygnus"
+    },
+    {
+      "slug": "alioth",
+      "name": "Alioth",
+      "category": "star",
+      "altitude_deg": 52.91,
+      "azimuth_deg": 301.22,
+      "mag_at_altitude": 1.81,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "alkaid",
+      "name": "Alkaid",
+      "category": "star",
+      "altitude_deg": 57.25,
+      "azimuth_deg": 284.52,
+      "mag_at_altitude": 1.89,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "dubhe",
+      "name": "Dubhe",
+      "category": "star",
+      "altitude_deg": 43.41,
+      "azimuth_deg": 319.24,
+      "mag_at_altitude": 1.9,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "gliese-gl-194b",
+      "name": "Gl 194B",
+      "category": "star",
+      "altitude_deg": 9.53,
+      "azimuth_deg": 0.51,
+      "mag_at_altitude": 1.93,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Auriga"
+    },
+    {
+      "slug": "polaris",
+      "name": "Polaris",
+      "category": "star",
+      "altitude_deg": 52.98,
+      "azimuth_deg": 0.57,
+      "mag_at_altitude": 2.02,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Minor"
+    },
+    {
+      "slug": "antares",
+      "name": "Antares",
+      "category": "star",
+      "altitude_deg": 9.26,
+      "azimuth_deg": 191.44,
+      "mag_at_altitude": 2.06,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Scorpius"
+    },
+    {
+      "slug": "kochab",
+      "name": "Kochab",
+      "category": "star",
+      "altitude_deg": 64.45,
+      "azimuth_deg": 337.04,
+      "mag_at_altitude": 2.09,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Minor"
+    },
+    {
+      "slug": "spica",
+      "name": "Spica",
+      "category": "star",
+      "altitude_deg": 8.34,
+      "azimuth_deg": 237.91,
+      "mag_at_altitude": 2.1,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Virgo"
+    },
+    {
+      "slug": "mars",
+      "name": "Mars",
+      "category": "planet",
+      "altitude_deg": 4.11,
+      "azimuth_deg": 282.84,
+      "mag_at_altitude": 2.11,
+      "source": {
+        "id": "curated"
+      },
+      "constellation": null
+    },
+    {
+      "slug": "rasalhague",
+      "name": "Rasalhague",
+      "category": "star",
+      "altitude_deg": 48.94,
+      "azimuth_deg": 174.57,
+      "mag_at_altitude": 2.15,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ophiuchus"
+    },
+    {
+      "slug": "eltanin",
+      "name": "Eltanin",
+      "category": "star",
+      "altitude_deg": 84.22,
+      "azimuth_deg": 106.8,
+      "mag_at_altitude": 2.24,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Draco"
+    },
+    {
+      "slug": "alphecca",
+      "name": "Alphecca",
+      "category": "star",
+      "altitude_deg": 56.76,
+      "azimuth_deg": 226.56,
+      "mag_at_altitude": 2.26,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Corona Borealis"
+    },
+    {
+      "slug": "sadr",
+      "name": "Sadr",
+      "category": "star",
+      "altitude_deg": 57,
+      "azimuth_deg": 94.75,
+      "mag_at_altitude": 2.27,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cygnus"
+    },
+    {
+      "slug": "mizar",
+      "name": "Mizar",
+      "category": "star",
+      "altitude_deg": 56.37,
+      "azimuth_deg": 296.63,
+      "mag_at_altitude": 2.27,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "cih",
+      "name": "Cih",
+      "category": "star",
+      "altitude_deg": 35.69,
+      "azimuth_deg": 33.15,
+      "mag_at_altitude": 2.29,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cassiopeia"
+    },
+    {
+      "slug": "mirfak",
+      "name": "Mirfak",
+      "category": "star",
+      "altitude_deg": 16.27,
+      "azimuth_deg": 18.86,
+      "mag_at_altitude": 2.3,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Perseus"
+    },
+    {
+      "slug": "schedar",
+      "name": "Schedar",
+      "category": "star",
+      "altitude_deg": 34.02,
+      "azimuth_deg": 38.48,
+      "mag_at_altitude": 2.4,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cassiopeia"
+    },
+    {
+      "slug": "caph",
+      "name": "Caph",
+      "category": "star",
+      "altitude_deg": 38.81,
+      "azimuth_deg": 39.81,
+      "mag_at_altitude": 2.4,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cassiopeia"
+    },
+    {
+      "slug": "izar",
+      "name": "Izar",
+      "category": "star",
+      "altitude_deg": 51.02,
+      "azimuth_deg": 242.73,
+      "mag_at_altitude": 2.41,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Boötes"
+    },
+    {
+      "slug": "merak",
+      "name": "Merak",
+      "category": "star",
+      "altitude_deg": 39.95,
+      "azimuth_deg": 313.72,
+      "mag_at_altitude": 2.45,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "alderamin",
+      "name": "Alderamin",
+      "category": "star",
+      "altitude_deg": 58.56,
+      "azimuth_deg": 49.19,
+      "mag_at_altitude": 2.48,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cepheus"
+    },
+    {
+      "slug": "phecda",
+      "name": "Phecda",
+      "category": "star",
+      "altitude_deg": 44.29,
+      "azimuth_deg": 304.8,
+      "mag_at_altitude": 2.5,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "aljanah",
+      "name": "Aljanah",
+      "category": "star",
+      "altitude_deg": 49.25,
+      "azimuth_deg": 97.21,
+      "mag_at_altitude": 2.54,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cygnus"
+    },
+    {
+      "slug": "alpheratz",
+      "name": "Alpheratz",
+      "category": "star",
+      "altitude_deg": 16.52,
+      "azimuth_deg": 62.88,
+      "mag_at_altitude": 2.57,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Andromeda"
+    },
+    {
+      "slug": "mirach",
+      "name": "Mirach",
+      "category": "star",
+      "altitude_deg": 14.33,
+      "azimuth_deg": 48.03,
+      "mag_at_altitude": 2.67,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Andromeda"
+    },
+    {
+      "slug": "almach",
+      "name": "Almach",
+      "category": "star",
+      "altitude_deg": 14.76,
+      "azimuth_deg": 35.16,
+      "mag_at_altitude": 2.67,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Andromeda"
+    },
+    {
+      "slug": "denebola",
+      "name": "Denebola",
+      "category": "star",
+      "altitude_deg": 15.81,
+      "azimuth_deg": 273,
+      "mag_at_altitude": 2.67,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Leo"
+    },
+    {
+      "slug": "enif",
+      "name": "Enif",
+      "category": "star",
+      "altitude_deg": 22.21,
+      "azimuth_deg": 103.68,
+      "mag_at_altitude": 2.71,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Pegasus"
+    },
+    {
+      "slug": "scheat",
+      "name": "Scheat",
+      "category": "star",
+      "altitude_deg": 24.7,
+      "azimuth_deg": 75.31,
+      "mag_at_altitude": 2.72,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Pegasus"
+    },
+    {
+      "slug": "athebyne",
+      "name": "Athebyne",
+      "category": "star",
+      "altitude_deg": 78.98,
+      "azimuth_deg": 321.83,
+      "mag_at_altitude": 2.73,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Draco"
+    },
+    {
+      "slug": "unukalhai",
+      "name": "Unukalhai",
+      "category": "star",
+      "altitude_deg": 38.97,
+      "azimuth_deg": 211.32,
+      "mag_at_altitude": 2.75,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Serpens"
+    },
+    {
+      "slug": "sabik",
+      "name": "Sabik",
+      "category": "star",
+      "altitude_deg": 20.71,
+      "azimuth_deg": 182.48,
+      "mag_at_altitude": 2.79,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ophiuchus"
+    },
+    {
+      "slug": "rastaban",
+      "name": "Rastaban",
+      "category": "star",
+      "altitude_deg": 88.12,
+      "azimuth_deg": 129.6,
+      "mag_at_altitude": 2.79,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Draco"
+    },
+    {
+      "slug": "hd-149757",
+      "name": "13 ζ Oph",
+      "category": "star",
+      "altitude_deg": 25.23,
+      "azimuth_deg": 191.68,
+      "mag_at_altitude": 2.81,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ophiuchus"
+    },
+    {
+      "slug": "muphrid",
+      "name": "Muphrid",
+      "category": "star",
+      "altitude_deg": 37.18,
+      "azimuth_deg": 248.67,
+      "mag_at_altitude": 2.81,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Boötes"
+    },
+    {
+      "slug": "kornephoros",
+      "name": "Kornephoros",
+      "category": "star",
+      "altitude_deg": 56.53,
+      "azimuth_deg": 201.52,
+      "mag_at_altitude": 2.82,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Hercules"
+    },
+    {
+      "slug": "ruchbah",
+      "name": "Ruchbah",
+      "category": "star",
+      "altitude_deg": 33.03,
+      "azimuth_deg": 30.18,
+      "mag_at_altitude": 2.83,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cassiopeia"
+    },
+    {
+      "slug": "hd-150680",
+      "name": "40 ζ Her",
+      "category": "star",
+      "altitude_deg": 66.94,
+      "azimuth_deg": 201.78,
+      "mag_at_altitude": 2.83,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Hercules"
+    },
+    {
+      "slug": "tarazed",
+      "name": "Tarazed",
+      "category": "star",
+      "altitude_deg": 38.24,
+      "azimuth_deg": 131.93,
+      "mag_at_altitude": 2.84,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Aquila"
+    },
+    {
+      "slug": "rasalgethi",
+      "name": "Rasalgethi",
+      "category": "star",
+      "altitude_deg": 50.84,
+      "azimuth_deg": 182.19,
+      "mag_at_altitude": 2.84,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Hercules"
+    },
+    {
+      "slug": "cebalrai",
+      "name": "Cebalrai",
+      "category": "star",
+      "altitude_deg": 40.83,
+      "azimuth_deg": 172.34,
+      "mag_at_altitude": 2.87,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ophiuchus"
+    },
+    {
+      "slug": "fawaris",
+      "name": "Fawaris",
+      "category": "star",
+      "altitude_deg": 65.4,
+      "azimuth_deg": 94.95,
+      "mag_at_altitude": 2.88,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cygnus"
+    },
+    {
+      "slug": "yed-prior",
+      "name": "Yed Prior",
+      "category": "star",
+      "altitude_deg": 31.09,
+      "azimuth_deg": 199.27,
+      "mag_at_altitude": 2.92,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ophiuchus"
+    },
+    {
+      "slug": "menkalinan",
+      "name": "Menkalinan",
+      "category": "star",
+      "altitude_deg": 8.82,
+      "azimuth_deg": 352.87,
+      "mag_at_altitude": 2.95,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Auriga"
+    },
+    {
+      "slug": "zubeneschamali",
+      "name": "Zubeneschamali",
+      "category": "star",
+      "altitude_deg": 21.81,
+      "azimuth_deg": 212.94,
+      "mag_at_altitude": 2.95,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Libra"
+    },
+    {
+      "slug": "cor-caroli",
+      "name": "Cor Caroli",
+      "category": "star",
+      "altitude_deg": 43.35,
+      "azimuth_deg": 278.8,
+      "mag_at_altitude": 2.98,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Canes Venatici"
+    },
+    {
+      "slug": "pherkad",
+      "name": "Pherkad",
+      "category": "star",
+      "altitude_deg": 67.58,
+      "azimuth_deg": 335.56,
+      "mag_at_altitude": 3.02,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Minor"
+    },
+    {
+      "slug": "dschubba",
+      "name": "Dschubba",
+      "category": "star",
+      "altitude_deg": 11.87,
+      "azimuth_deg": 198.73,
+      "mag_at_altitude": 3.04,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Scorpius"
+    },
+    {
+      "slug": "markab",
+      "name": "Markab",
+      "category": "star",
+      "altitude_deg": 14.57,
+      "azimuth_deg": 83.76,
+      "mag_at_altitude": 3.07,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Pegasus"
+    },
+    {
+      "slug": "okab",
+      "name": "Okab",
+      "category": "star",
+      "altitude_deg": 45.31,
+      "azimuth_deg": 142.35,
+      "mag_at_altitude": 3.07,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Aquila"
+    },
+    {
+      "slug": "seginus",
+      "name": "Seginus",
+      "category": "star",
+      "altitude_deg": 57.55,
+      "azimuth_deg": 259.15,
+      "mag_at_altitude": 3.08,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Boötes"
+    },
+    {
+      "slug": "altais",
+      "name": "Altais",
+      "category": "star",
+      "altitude_deg": 70.65,
+      "azimuth_deg": 32.19,
+      "mag_at_altitude": 3.08,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Draco"
+    },
+    {
+      "slug": "albireo",
+      "name": "Albireo",
+      "category": "star",
+      "altitude_deg": 55.1,
+      "azimuth_deg": 123.86,
+      "mag_at_altitude": 3.09,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cygnus"
+    },
+    {
+      "slug": "zosma",
+      "name": "Zosma",
+      "category": "star",
+      "altitude_deg": 15.38,
+      "azimuth_deg": 283.61,
+      "mag_at_altitude": 3.1,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Leo"
+    },
+    {
+      "slug": "acrab",
+      "name": "Acrab",
+      "category": "star",
+      "altitude_deg": 14.87,
+      "azimuth_deg": 198.12,
+      "mag_at_altitude": 3.13,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Scorpius"
+    },
+    {
+      "slug": "vindemiatrix",
+      "name": "Vindemiatrix",
+      "category": "star",
+      "altitude_deg": 23.72,
+      "azimuth_deg": 255.57,
+      "mag_at_altitude": 3.14,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Virgo"
+    },
+    {
+      "slug": "matar",
+      "name": "Matar",
+      "category": "star",
+      "altitude_deg": 29.31,
+      "azimuth_deg": 77.53,
+      "mag_at_altitude": 3.14,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Pegasus"
+    },
+    {
+      "slug": "sarin",
+      "name": "Sarin",
+      "category": "star",
+      "altitude_deg": 61.29,
+      "azimuth_deg": 182.57,
+      "mag_at_altitude": 3.15,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Hercules"
+    },
+    {
+      "slug": "algol",
+      "name": "Algol",
+      "category": "star",
+      "altitude_deg": 8.71,
+      "azimuth_deg": 24.49,
+      "mag_at_altitude": 3.16,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Perseus"
+    },
+    {
+      "slug": "hd-96833",
+      "name": "52 ψ UMa",
+      "category": "star",
+      "altitude_deg": 32.86,
+      "azimuth_deg": 301.74,
+      "mag_at_altitude": 3.17,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "hd-156283",
+      "name": "67 π Her",
+      "category": "star",
+      "altitude_deg": 73.25,
+      "azimuth_deg": 183.89,
+      "mag_at_altitude": 3.17,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Hercules"
+    },
+    {
+      "slug": "aldhibah",
+      "name": "Aldhibah",
+      "category": "star",
+      "altitude_deg": 77.72,
+      "azimuth_deg": 353.83,
+      "mag_at_altitude": 3.17,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Draco"
+    },
+    {
+      "slug": "alfirk",
+      "name": "Alfirk",
+      "category": "star",
+      "altitude_deg": 58.37,
+      "azimuth_deg": 33.8,
+      "mag_at_altitude": 3.26,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cepheus"
+    },
+    {
+      "slug": "hd-18925",
+      "name": "23 γ Per",
+      "category": "star",
+      "altitude_deg": 20.71,
+      "azimuth_deg": 20.61,
+      "mag_at_altitude": 3.27,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Perseus"
+    },
+    {
+      "slug": "hd-153210",
+      "name": "27 κ Oph",
+      "category": "star",
+      "altitude_deg": 45.6,
+      "azimuth_deg": 187.99,
+      "mag_at_altitude": 3.27,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ophiuchus"
+    },
+    {
+      "slug": "errai",
+      "name": "Errai",
+      "category": "star",
+      "altitude_deg": 50.83,
+      "azimuth_deg": 19.51,
+      "mag_at_altitude": 3.27,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cepheus"
+    },
+    {
+      "slug": "sulafat",
+      "name": "Sulafat",
+      "category": "star",
+      "altitude_deg": 62.82,
+      "azimuth_deg": 129.96,
+      "mag_at_altitude": 3.27,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Lyra"
+    },
+    {
+      "slug": "nunki",
+      "name": "Nunki",
+      "category": "star",
+      "altitude_deg": 7.6,
+      "azimuth_deg": 158.55,
+      "mag_at_altitude": 3.29,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Sagittarius"
+    },
+    {
+      "slug": "hd-202109",
+      "name": "64 ζ Cyg",
+      "category": "star",
+      "altitude_deg": 42.62,
+      "azimuth_deg": 95.14,
+      "mag_at_altitude": 3.3,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cygnus"
+    },
+    {
+      "slug": "edasich",
+      "name": "Edasich",
+      "category": "star",
+      "altitude_deg": 73.14,
+      "azimuth_deg": 300.17,
+      "mag_at_altitude": 3.3,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Draco"
+    },
+    {
+      "slug": "algieba",
+      "name": "Algieba",
+      "category": "star",
+      "altitude_deg": 7.23,
+      "azimuth_deg": 293.58,
+      "mag_at_altitude": 3.31,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Leo"
+    },
+    {
+      "slug": "tania-australis",
+      "name": "Tania Australis",
+      "category": "star",
+      "altitude_deg": 24.84,
+      "azimuth_deg": 306.77,
+      "mag_at_altitude": 3.33,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "megrez",
+      "name": "Megrez",
+      "category": "star",
+      "altitude_deg": 48.66,
+      "azimuth_deg": 306.56,
+      "mag_at_altitude": 3.39,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "zubenelgenubi",
+      "name": "Zubenelgenubi",
+      "category": "star",
+      "altitude_deg": 13.34,
+      "azimuth_deg": 216.74,
+      "mag_at_altitude": 3.4,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Libra"
+    },
+    {
+      "slug": "hd-82328",
+      "name": "25 θ UMa",
+      "category": "star",
+      "altitude_deg": 27.59,
+      "azimuth_deg": 321.2,
+      "mag_at_altitude": 3.4,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "hd-168723",
+      "name": "58 η Ser",
+      "category": "star",
+      "altitude_deg": 32.18,
+      "azimuth_deg": 161.88,
+      "mag_at_altitude": 3.4,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Serpens"
+    },
+    {
+      "slug": "yed-posterior",
+      "name": "Yed Posterior",
+      "category": "star",
+      "altitude_deg": 30.31,
+      "azimuth_deg": 197.92,
+      "mag_at_altitude": 3.43,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ophiuchus"
+    },
+    {
+      "slug": "hd-198149",
+      "name": "3 η Cep",
+      "category": "star",
+      "altitude_deg": 62.28,
+      "azimuth_deg": 51.86,
+      "mag_at_altitude": 3.44,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cepheus"
+    },
+    {
+      "slug": "hd-161797",
+      "name": "86 μ Her",
+      "category": "star",
+      "altitude_deg": 63.76,
+      "azimuth_deg": 166.93,
+      "mag_at_altitude": 3.44,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Hercules"
+    },
+    {
+      "slug": "hd-210745",
+      "name": "21 ζ Cep",
+      "category": "star",
+      "altitude_deg": 51.06,
+      "azimuth_deg": 52.83,
+      "mag_at_altitude": 3.45,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cepheus"
+    },
+    {
+      "slug": "talitha",
+      "name": "Talitha",
+      "category": "star",
+      "altitude_deg": 21.56,
+      "azimuth_deg": 323.9,
+      "mag_at_altitude": 3.46,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "hd-135722",
+      "name": "49 δ Boo",
+      "category": "star",
+      "altitude_deg": 59.97,
+      "azimuth_deg": 240.14,
+      "mag_at_altitude": 3.49,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Boötes"
+    },
+    {
+      "slug": "hd-150997",
+      "name": "44 η Her",
+      "category": "star",
+      "altitude_deg": 74.01,
+      "azimuth_deg": 207.62,
+      "mag_at_altitude": 3.49,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Hercules"
+    },
+    {
+      "slug": "hd-191692",
+      "name": "65 θ Aql",
+      "category": "star",
+      "altitude_deg": 25.22,
+      "azimuth_deg": 131.35,
+      "mag_at_altitude": 3.51,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Aquila"
+    },
+    {
+      "slug": "segin",
+      "name": "Segin",
+      "category": "star",
+      "altitude_deg": 33.86,
+      "azimuth_deg": 24.51,
+      "mag_at_altitude": 3.51,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cassiopeia"
+    },
+    {
+      "slug": "nekkar",
+      "name": "Nekkar",
+      "category": "star",
+      "altitude_deg": 63.25,
+      "azimuth_deg": 254.56,
+      "mag_at_altitude": 3.51,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Boötes"
+    },
+    {
+      "slug": "hd-182640",
+      "name": "30 δ Aql",
+      "category": "star",
+      "altitude_deg": 33.49,
+      "azimuth_deg": 141.51,
+      "mag_at_altitude": 3.52,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Aquila"
+    },
+    {
+      "slug": "sheliak",
+      "name": "Sheliak",
+      "category": "star",
+      "altitude_deg": 64.38,
+      "azimuth_deg": 132.7,
+      "mag_at_altitude": 3.54,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Lyra"
+    },
+    {
+      "slug": "muscida",
+      "name": "Muscida",
+      "category": "star",
+      "altitude_deg": 30.28,
+      "azimuth_deg": 335.15,
+      "mag_at_altitude": 3.55,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Ursa Major"
+    },
+    {
+      "slug": "hd-216228",
+      "name": "32 ι Cep",
+      "category": "star",
+      "altitude_deg": 50.21,
+      "azimuth_deg": 38.41,
+      "mag_at_altitude": 3.56,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Cepheus"
+    },
+    {
+      "slug": "hd-170153",
+      "name": "44 χ Dra",
+      "category": "star",
+      "altitude_deg": 69.77,
+      "azimuth_deg": 12.61,
+      "mag_at_altitude": 3.56,
+      "source": {
+        "id": "hyg"
+      },
+      "constellation": "Draco"
+    }
+  ]
+}

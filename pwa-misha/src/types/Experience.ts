@@ -1,4 +1,5 @@
-import Skill from "@types/Skill"
+import type { Skill } from "./Skill"
+import type { LandmarkKind } from "./Planet";
 
 export type Experience = {
     name: string
@@ -9,10 +10,12 @@ export type Experience = {
     start_date: Date
     subtitle?: string
     end_date: Date
+    current?: boolean
     description_short: string
     description_long?: string
     bullet_point_description?: string[]
     skills?: Skill[]
+    path?: { placeId: string; placeTitle: string; contentTitle?: string; contentSubtitle?: string; landmark: Extract<LandmarkKind, "school" | "stadium" | "office">; section: string };
 };
 
 function subtractDatesInDays(date1: Date, date2: Date): number {
@@ -31,12 +34,17 @@ function getShortYearTexts(start_date: Date, end_date: Date): string[] {
 }
 
 export function getDateRangeString(experience: Experience, alwaysIncludeMonths?:boolean, longMonthText?:boolean): string {
+    if (experience.current) {
+        const startMonth = experience.start_date.toLocaleString('en-GB', { month: longMonthText ? "long" : "short" })
+        const startYear = experience.start_date.getFullYear().toString().slice(-2)
+        return `${startMonth} ${startYear} - Present`
+    }
     const experience_start_date_year : number = experience.start_date.getFullYear()
     const experience_end_date_year : number = experience.end_date.getFullYear()
     const lessThanNineMonths : boolean = subtractDatesInDays(experience.end_date, experience.start_date) < 30*9
     const autoIncludeMonths : boolean = lessThanNineMonths && experience_start_date_year != experience_end_date_year
     const shortYears: string[] = getShortYearTexts(experience.start_date, experience.end_date)
-    const month_type : string = (longMonthText) ? "long" : "short"
+    const month_type: "long" | "short" = longMonthText ? "long" : "short"
     if (
         experience_start_date_year == experience_end_date_year ||
         autoIncludeMonths ||
@@ -53,8 +61,4 @@ export function getDateRangeString(experience: Experience, alwaysIncludeMonths?:
         )
     }
     return experience_start_date_year + " - " + experience_end_date_year
-}
-
-export function getExperienceKey(experience: Experience) {
-    return experience.name.replaceAll(' ','')
 }
