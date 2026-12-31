@@ -6,4 +6,5 @@
 .area-place:hover { background: #f3e3ae0b; }
 .area-entry:focus-visible, .area-place:focus-visible { outline: 1px dashed #fff0c1; outline-offset: 1px; background: #f3e3ae12; }
 .area-entry:hover .place-whisper, .area-entry:focus-visible .place-whisper, .area-place:hover .place-whisper, .area-place:focus-visible .place-whisper { opacity: .9; }
+.planet-map.map-entered:not(.map-in-area) .world-island.is-active .area-entry .place-whisper, .planet-map.map-in-area .world-island.is-active .area-place .place-whisper { opacity: .88; }
 .area-entry:disabled, .area-place:disabled { pointer-events: none; }
