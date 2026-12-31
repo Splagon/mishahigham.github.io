@@ -2,7 +2,6 @@ import { PlanetArticle, PlanetSection } from "../../components/PlanetArticle";
 import AboutPlanet from "./AboutPlanet";
 import ArtPlanet from "./ArtPlanet";
 import NotesPlanet from "./NotesPlanet";
-import NightNote from "./NightNote";
 import PathPlanet from "./PathPlanet";
 import ProjectsPlanet from "./ProjectsPlanet";
 import type { PlanetId } from "../../types/Planet";
@@ -20,6 +19,5 @@ function getContents(planetId: PlanetId, placeId: string, placeTitle: string, pl
   if (planetId === "path") return <PathPlanet placeId={placeId} placeTitle={placeTitle} placeSubtitle={placeSubtitle} />;
   if (placeId === "about") return <AboutPlanet />;
   if (placeId === "garden") return <PlanetSection><ul className="reference-list"><li>Hypnospace Outlaw</li><li>The Amazing World of Gumball</li><li>Mixed media</li></ul></PlanetSection>;
-  if (placeId === "moon") return <NightNote />;
-  return <NotesPlanet />;
+  return <NotesPlanet placeId={placeId} />;
 }

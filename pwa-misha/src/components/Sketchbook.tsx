@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState, type PointerEvent } from "react";
-import { Rocket } from "lucide-react";
+import { Eraser, Rocket } from "lucide-react";
 import { captureRocket } from "../utils/captureRocket";
 import type { RocketArtwork } from "../types/Rocket";
 
@@ -12,6 +12,7 @@ export default function Sketchbook({ rocketCount, onLaunchRocket, onClearRockets
   const brush = useRef<{ id: number; x: number; y: number } | null>(null);
   const edited = useRef(false);
   const [ink, setInk] = useState(INKS[0]);
+  const [tool, setTool] = useState<"pen" | "eraser">("pen");
   const [brushSize, setBrushSize] = useState(12);
   const [hasDrawing, setHasDrawing] = useState(false);
   const [message, setMessage] = useState("");
@@ -40,6 +41,7 @@ export default function Sketchbook({ rocketCount, onLaunchRocket, onClearRockets
     const deltaX = to.x - from.x;
     const deltaY = to.y - from.y;
     const steps = Math.max(1, Math.ceil(Math.hypot(deltaX, deltaY) / brushSize));
+    context.globalCompositeOperation = tool === "eraser" ? "destination-out" : "source-over";
     context.fillStyle = ink;
     for (let step = 0; step <= steps; step += 1) {
       const progress = step / steps;
@@ -47,6 +49,7 @@ export default function Sketchbook({ rocketCount, onLaunchRocket, onClearRockets
       const y = Math.floor((from.y + deltaY * progress) / brushSize) * brushSize;
       context.fillRect(x, y, brushSize, brushSize);
     }
+    context.globalCompositeOperation = "source-over";
   }
 
   function draw(event: PointerEvent<HTMLCanvasElement>) {
@@ -66,14 +69,22 @@ export default function Sketchbook({ rocketCount, onLaunchRocket, onClearRockets
     event.currentTarget.setPointerCapture(event.pointerId);
     setMessage("");
     draw(event);
-    setHasDrawing(true);
+    if (tool === "pen") setHasDrawing(true);
   }
 
   function saveDrawing(event: PointerEvent<HTMLCanvasElement>) {
     if (brush.current?.id !== event.pointerId) return;
     brush.current = null;
     if (event.currentTarget.hasPointerCapture(event.pointerId)) event.currentTarget.releasePointerCapture(event.pointerId);
-    try { localStorage.setItem(STORAGE_KEY, event.currentTarget.toDataURL("image/png")); } catch { /* Keep the current page usable if storage is full. */ }
+    const drawingExists = tool !== "eraser" || hasVisiblePixels(event.currentTarget);
+    if (tool === "eraser") setHasDrawing(drawingExists);
+    try { if (drawingExists) localStorage.setItem(STORAGE_KEY, event.currentTarget.toDataURL("image/png")); else localStorage.removeItem(STORAGE_KEY); } catch { /* Keep the current page usable if storage is full. */ }
+  }
+
+  function hasVisiblePixels(canvas: HTMLCanvasElement): boolean {
+    const pixels = canvas.getContext("2d")!.getImageData(0, 0, canvas.width, canvas.height).data;
+    for (let index = 3; index < pixels.length; index += 4) if (pixels[index] > 0) return true;
+    return false;
   }
 
   function clearDrawing() {
@@ -94,17 +105,18 @@ export default function Sketchbook({ rocketCount, onLaunchRocket, onClearRockets
     onLaunchRocket(artwork);
   }
 
-  return <div className="sketchbook">
-    <div className="ink-box" role="group" aria-label="Pixel pen colours">
-      {INKS.map((colour, index) => <button key={colour} type="button" className="ink-swatch" style={{ background: colour }} aria-label={["Graphite", "Rose", "Moss green", "Ochre"][index]} aria-pressed={ink === colour} onClick={() => setInk(colour)} />)}
-      <label className="custom-ink"><span>Any colour</span><input type="color" aria-label="Choose any colour" value={ink} onChange={(event) => setInk(event.currentTarget.value)} /></label>
-      <button type="button" className="rubber" onClick={clearDrawing}>Clear</button>
+  return <div className="sketchbook" data-tool={tool}>
+    <div className="ink-box" role="group" aria-label="Pixel drawing tools and colours">
+      {INKS.map((colour, index) => <button key={colour} type="button" className="ink-swatch" style={{ background: colour }} aria-label={["Graphite", "Rose", "Moss green", "Ochre"][index]} aria-pressed={tool === "pen" && ink === colour} onClick={() => { setInk(colour); setTool("pen"); }} />)}
+      <label className="custom-ink"><span>Any colour</span><input type="color" aria-label="Choose any colour" value={ink} onChange={(event) => { setInk(event.currentTarget.value); setTool("pen"); }} /></label>
+      <button type="button" className="eraser-tool" aria-label="Pixel eraser" aria-pressed={tool === "eraser"} onClick={() => setTool("eraser")}><Eraser size={15} aria-hidden="true" /><span>Eraser</span></button>
+      <button type="button" className="rubber" onClick={clearDrawing}>Clear all</button>
     </div>
     <div className="drawing-options">
       <label className="brush-control"><span>Thickness <output>{brushSize}px</output></span><input type="range" min={BRUSH_SIZES.min} max={BRUSH_SIZES.max} step={BRUSH_SIZES.step} value={brushSize} onChange={(event) => setBrushSize(Number(event.currentTarget.value))} /></label>
     </div>
     <canvas ref={canvasRef} width="800" height="540" onPointerDown={startDrawing} onPointerMove={draw} onPointerUp={saveDrawing} onPointerCancel={saveDrawing} onLostPointerCapture={saveDrawing} aria-label="Draw a rocket pointing up with square pixel blocks, using your finger or a pointer." />
-    <p className="sketchbook-caption">Pixel Pen · square blocks · choose any colour and thickness</p>
+    <p className="sketchbook-caption">{tool === "eraser" ? "Pixel Eraser · square blocks · adjust thickness" : "Pixel Pen · square blocks · choose any colour and thickness"}</p>
     <div className="launch-actions"><button className="launch-rocket" type="button" disabled={!hasDrawing} onClick={launchRocket}><Rocket size={16} aria-hidden="true" /><span>Launch rocket</span></button><button className="clear-rockets" type="button" disabled={!rocketCount} onClick={onClearRockets}>Clear rockets ({rocketCount})</button></div>
     {message && <p className="sketchbook-message" role="status">{message}</p>}
   </div>;

@@ -1,27 +1,27 @@
 .prism-field { position: absolute; z-index: 0; inset: 0; overflow: hidden; pointer-events: none; }
-.prism-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: .38; mix-blend-mode: screen; }
+.prism-canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; opacity: .2; mix-blend-mode: screen; }
 .prism-fallback { position: absolute; inset: 0; transition: opacity 600ms ease; }
 .prism-field-ready .prism-fallback { opacity: 0; }
 .depth-1 .prism-fallback { opacity: .6; }
 .depth-2 .prism-fallback { opacity: .35; }
 .depth-3 .prism-fallback { opacity: .25; }
 .depth-1 .prism-field-ready .prism-fallback, .depth-2 .prism-field-ready .prism-fallback, .depth-3 .prism-field-ready .prism-fallback { opacity: 0; }
-.prism-caustic { position: absolute; left: var(--refraction-x, 18%); top: var(--refraction-y, 26%); width: max(110vw, 1000px); aspect-ratio: 1.5; transform: translate(-50%, -50%) rotate(var(--refraction-angle, -11deg)); opacity: .28; mix-blend-mode: screen; background: radial-gradient(ellipse at 50% 50%, transparent 42%, var(--light-1, #8dd8d1) 45%, var(--light-2, #efc1da) 48%, #fff2c9 49%, transparent 54%), radial-gradient(ellipse at 52% 52%, transparent 49%, var(--light-3, #d8c5ec) 51%, transparent 58%); mask-image: repeating-linear-gradient(90deg, #000 0 10px, #0007 11px 12px, transparent 12px 14px); }
-.prism-threads { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--light-1, #8dd8d1); stroke-width: .8; opacity: .14; transform: rotate(var(--refraction-angle, -8deg)); mix-blend-mode: screen; }
+.prism-caustic { position: absolute; left: var(--refraction-x, 18%); top: var(--refraction-y, 26%); width: max(110vw, 1000px); aspect-ratio: 1.5; transform: translate(-50%, -50%) rotate(var(--refraction-angle, -11deg)); opacity: .15; mix-blend-mode: screen; background: radial-gradient(ellipse at 50% 50%, transparent 42%, var(--light-1, #8dd8d1) 45%, var(--light-2, #efc1da) 48%, #fff2c9 49%, transparent 54%), radial-gradient(ellipse at 52% 52%, transparent 49%, var(--light-3, #d8c5ec) 51%, transparent 58%); mask-image: repeating-linear-gradient(90deg, #000 0 10px, #0007 11px 12px, transparent 12px 14px); }
+.prism-threads { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--light-1, #8dd8d1); stroke-width: .8; opacity: .075; transform: rotate(var(--refraction-angle, -8deg)); mix-blend-mode: screen; }
 .prism-threads path { vector-effect: non-scaling-stroke; }
 .prism-threads path + path { stroke: var(--light-3, #e8cc78); stroke-width: .6; }
-.prism-ribbon { position: absolute; pointer-events: none; mix-blend-mode: screen; opacity: .1; background: linear-gradient(115deg, transparent 24%, var(--light-1, #8dd8d1) 38%, var(--light-2, #efc1da) 41%, #fff4cf 42%, transparent 49%); }
+.prism-ribbon { position: absolute; pointer-events: none; mix-blend-mode: screen; opacity: .055; background: linear-gradient(115deg, transparent 24%, var(--light-1, #8dd8d1) 38%, var(--light-2, #efc1da) 41%, #fff4cf 42%, transparent 49%); }
 .prism-ribbon-one { top: -25%; right: -10%; width: 40%; height: 130%; transform: rotate(27deg); clip-path: polygon(40% 0, 69% 0, 100% 100%, 63% 100%, 0 11%); }
-.prism-ribbon-two { bottom: -45%; left: 17%; width: 45%; height: 90%; opacity: .055; transform: rotate(65deg); clip-path: polygon(34% 0, 66% 0, 100% 100%, 48% 100%, 0 9%); }
+.prism-ribbon-two { bottom: -45%; left: 17%; width: 45%; height: 90%; opacity: .03; transform: rotate(65deg); clip-path: polygon(34% 0, 66% 0, 100% 100%, 48% 100%, 0 9%); }
 @media (hover: none), (pointer: coarse) {
   .prism-fallback { opacity: .42; }
   .depth-1 .prism-fallback { opacity: .32; }
   .depth-2 .prism-fallback { opacity: .22; }
   .depth-3 .prism-fallback { opacity: .14; }
-  .prism-caustic { width: max(150vw, 560px); opacity: .16; }
-  .prism-threads { opacity: .075; }
-  .prism-ribbon-one { top: -20%; right: -40%; width: 85%; height: 120%; opacity: .075; transform: rotate(24deg); }
-  .prism-ribbon-two { bottom: -35%; left: -28%; width: 80%; height: 85%; opacity: .04; transform: rotate(-19deg); }
+  .prism-caustic { width: max(150vw, 560px); opacity: .085; }
+  .prism-threads { opacity: .04; }
+  .prism-ribbon-one { top: -20%; right: -40%; width: 85%; height: 120%; opacity: .04; transform: rotate(24deg); }
+  .prism-ribbon-two { bottom: -35%; left: -28%; width: 80%; height: 85%; opacity: .02; transform: rotate(-19deg); }
 }
 @media (prefers-reduced-motion: reduce) { .prism-fallback { transition: none; } }
 

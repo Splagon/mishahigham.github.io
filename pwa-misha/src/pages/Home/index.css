@@ -70,6 +70,9 @@
 .ink-swatch[aria-pressed="true"] { border-color: #ece5cc; outline-color: #605c66; }
 .custom-ink { display: inline-flex; align-items: center; gap: 4px; color: #726b5c; font: 11px/1.2 var(--font-body); }
 .custom-ink input { width: 25px; height: 24px; padding: 1px; border: 1px solid #a89e86; background: #f2ebd5; }
+.eraser-tool { display: inline-flex; align-items: center; justify-content: center; gap: 5px; padding: 5px 8px; border: 1px solid #a79b84; color: #655f53; background: #e9dfc8; font: 700 12px/1.2 var(--font-body); }
+.eraser-tool[aria-pressed="true"] { border-color: #536f66; color: #213b37; background: #b8d4c4; box-shadow: inset 0 0 0 1px #fff7d477; }
+.eraser-tool:focus-visible, .rubber:focus-visible { outline: 2px solid #365f70; outline-offset: 2px; }
 .rubber { margin-left: auto; padding: 4px 7px; border: 1px solid #a79b84; color: #726457; background: #e0c5b3; font: 700 12px/1.4 var(--font-body); transform: rotate(-3deg); }
 .drawing-options { display: flex; align-items: end; gap: 12px; margin: 0 0 10px; }
 .brush-control { display: grid; flex: 1; gap: 4px; color: #726b5c; font: 11px/1.2 var(--font-body); }
@@ -115,7 +118,9 @@
   .ink-swatch { width: 44px; height: 44px; justify-self: center; }
   .custom-ink { grid-column: span 2; min-height: 44px; font-size: 12px; }
   .custom-ink input { width: 44px; height: 44px; }
-  .rubber { grid-column: span 2; justify-self: end; min-width: 82px; min-height: 44px; margin: 0; transform: none; }
+  .eraser-tool, .rubber { grid-column: span 2; min-width: 0; min-height: 44px; margin: 0; transform: none; }
+  .eraser-tool { justify-self: start; width: 100%; }
+  .rubber { justify-self: end; width: 100%; }
   .drawing-options { display: block; }
   .brush-control { gap: 7px; font-size: 13px; }
   .brush-control input { height: 34px; }
