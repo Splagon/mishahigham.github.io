@@ -60,8 +60,6 @@ const MATERIAL_FREQUENCY: Record<PlanetId, number> = { about: 10, art: 13, proje
 const BAYER_4 = [[0, 8, 2, 10], [12, 4, 14, 6], [3, 11, 1, 9], [15, 7, 13, 5]];
 
 type RGB = [number, number, number];
-type RoadPoint = { x: number; y: number };
-type RoadSegment = { from: RoadPoint; to: RoadPoint };
 export type PlanetMaterial = { kind: string; frequency: number };
 export type PlanetGeneration = { seed: number; material: PlanetMaterial };
 const PLANET_ORDER: PlanetId[] = ["about", "art", "projects", "path", "notes"];
@@ -108,52 +106,6 @@ function surfaceWave(kind: string, x: number, y: number, frequency: number, nois
   return Math.sin((Math.atan2(centredY, centredX) * 1.9 + radius * 3.2 + bend) * frequency);
 }
 
-function segmentDistance(x: number, y: number, start: RoadPoint, end: RoadPoint): number {
-  const dx = end.x - start.x;
-  const dy = end.y - start.y;
-  const length = dx * dx + dy * dy;
-  if (length < 0.01) return Math.hypot(x - start.x, y - start.y);
-  const progress = Math.max(0, Math.min(1, ((x - start.x) * dx + (y - start.y) * dy) / length));
-  return Math.hypot(x - start.x - progress * dx, y - start.y - progress * dy);
-}
-
-function createPlanetRoads(areas: Area[], seed: number): RoadSegment[] {
-  const roads: RoadSegment[] = [];
-  for (let route = 1; route < areas.length; route += 1) {
-    const from = areas[route - 1];
-    const to = areas[route];
-    const dx = to.x - from.x;
-    const dy = to.y - from.y;
-    const length = Math.hypot(dx, dy);
-    if (length < 1) continue;
-    const normalX = -dy / length;
-    const normalY = dx / length;
-    const bendSize = Math.min(12, length * .24);
-    const firstBend = (hash(seed, route + 31, 73) * 2 - 1) * bendSize;
-    const secondBend = (hash(seed, route + 47, 91) * 2 - 1) * bendSize;
-    const firstControl = { x: from.x + dx * .32 + normalX * firstBend, y: from.y + dy * .32 + normalY * firstBend };
-    const secondControl = { x: from.x + dx * .68 + normalX * secondBend, y: from.y + dy * .68 + normalY * secondBend };
-    let previous = { x: from.x, y: from.y };
-    for (let step = 1; step <= 6; step += 1) {
-      const progress = step / 6;
-      const inverse = 1 - progress;
-      const point = {
-        x: inverse ** 3 * from.x + 3 * inverse ** 2 * progress * firstControl.x + 3 * inverse * progress ** 2 * secondControl.x + progress ** 3 * to.x,
-        y: inverse ** 3 * from.y + 3 * inverse ** 2 * progress * firstControl.y + 3 * inverse * progress ** 2 * secondControl.y + progress ** 3 * to.y,
-      };
-      roads.push({ from: previous, to: point });
-      previous = point;
-    }
-  }
-  return roads;
-}
-
-function getRoadDistance(x: number, y: number, roads: RoadSegment[]): number {
-  let closest = Infinity;
-  for (const road of roads) closest = Math.min(closest, segmentDistance(x, y, road.from, road.to));
-  return closest;
-}
-
 function variedPalette(planetId: PlanetId, seed: number): RGB[] {
   const options = PALETTES[planetId];
   const source = options[Math.floor(hash(seed, 2, 7) * options.length)].map(colourChannels).map(boostChroma);
@@ -183,7 +135,7 @@ export function createPlanetGenerations(pageSeed: number): Record<PlanetId, Plan
   })) as Record<PlanetId, PlanetGeneration>;
 }
 
-function samplePlanetColour(x: number, y: number, gridSize: number, seed: number, material: PlanetMaterial, palette: RGB[], roads: RoadSegment[], tilt: number): RGB | null {
+function samplePlanetColour(x: number, y: number, gridSize: number, seed: number, material: PlanetMaterial, palette: RGB[], tilt: number): RGB | null {
   const radius = Math.hypot(x, y);
   if (radius > 0.93) return null;
   const u = (x + 1) / 2;
@@ -204,10 +156,7 @@ function samplePlanetColour(x: number, y: number, gridSize: number, seed: number
   const dither = BAYER_4[(pixelY + seed % 4) & 3][(pixelX + Math.floor(seed / 4) % 4) & 3] / 16;
   const shadow = Math.max(0, Math.min(1, (0.44 - lightDirection) / 0.44));
   const shadowShade = 1 - Math.min(1, Math.floor(shadow * 5 + dither) / 5) * 0.68;
-  const routeDistance = getRoadDistance(u * 100, v * 100, roads);
-  const routeColour = routeDistance < 1.3 ? palette[4] : routeDistance < 3.6 ? palette[1] : null;
-  const finalColour = routeColour ?? pixel;
-  return [Math.min(255, finalColour[0] * pixelShade * shadowShade), Math.min(255, finalColour[1] * pixelShade * shadowShade), Math.min(255, finalColour[2] * pixelShade * shadowShade)];
+  return [Math.min(255, pixel[0] * pixelShade * shadowShade), Math.min(255, pixel[1] * pixelShade * shadowShade), Math.min(255, pixel[2] * pixelShade * shadowShade)];
 }
 
 export function drawPixelPlanet(canvas: HTMLCanvasElement, planetId: PlanetId, areas: Area[], seed: number, material: PlanetMaterial, gridSize: number, defaultIcon: LandmarkKind = "cog"): void {
@@ -218,7 +167,6 @@ export function drawPixelPlanet(canvas: HTMLCanvasElement, planetId: PlanetId, a
   context.imageSmoothingEnabled = false;
   const image = context.createImageData(gridSize, gridSize);
   const palette = variedPalette(planetId, seed);
-  const roads = createPlanetRoads(areas, seed);
   const tilt = hash(seed, 3, 11) * Math.PI * 2;
   const samplesPerAxis = gridSize < 96 ? 2 : 1;
 
@@ -231,7 +179,7 @@ export function drawPixelPlanet(canvas: HTMLCanvasElement, planetId: PlanetId, a
         for (let sampleX = 0; sampleX < samplesPerAxis; sampleX += 1) {
           const x = (px + (sampleX + 0.5) / samplesPerAxis) / gridSize * 2 - 1;
           const y = (py + (sampleY + 0.5) / samplesPerAxis) / gridSize * 2 - 1;
-          const colour = samplePlanetColour(x, y, gridSize, seed, material, palette, roads, tilt);
+          const colour = samplePlanetColour(x, y, gridSize, seed, material, palette, tilt);
           if (!colour) continue;
           total[0] += colour[0];
           total[1] += colour[1];

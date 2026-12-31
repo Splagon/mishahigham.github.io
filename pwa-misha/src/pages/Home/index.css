@@ -130,6 +130,13 @@
 }
 @media (max-height: 650px) and (min-width: 701px) { .welcome-copy { top: 24%; } .welcome-copy h1 { font-size: 70px; }        .discovery-note { top: 22%; max-height: 61%; } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+@media (max-width: 480px) {
+  .home-footer { flex-wrap: nowrap; justify-content: center; gap: 8px; }
+  .home-footer .copyright, .home-footer .sky-credit { font-size: clamp(10px, 2.7vw, 11px); line-height: 1.4; white-space: nowrap; }
+  .home-footer .sky-credit { display: inline-flex; align-items: center; gap: 8px; }
+  .home-footer .sky-credit::before { content: "·"; color: #92958f; }
+  .home-footer .sky-credit summary { text-align: left; }
+}
 
 /* Scraps pinned to the homepage. */
 .universe { background-color: #060c10; }
@@ -156,6 +163,9 @@
   .close-note { width: 44px; height: 44px; }
   .note-reading { flex: 1 1 auto; min-height: 0; padding: 16px 20px calc(20px + env(safe-area-inset-bottom, 0px)); }
   .note-reading > h2 { margin-bottom: 14px; font-size: 28px; }
+}
+@media (max-width: 540px) and (orientation: portrait) {
+  .discovery-note:not(.note-sketchbook) { top: auto; bottom: max(clamp(18px, 5vw, 24px), env(safe-area-inset-bottom, 0px)); max-height: min(46dvh, calc(100dvh - 240px)); }
 }
 
 .universe { background-image: radial-gradient(ellipse at 23% 25%, #17354240, transparent 43%), radial-gradient(ellipse at 81% 72%, #54283b30, transparent 39%); }
