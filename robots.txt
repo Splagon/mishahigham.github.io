@@ -1,3 +1,4 @@
 User-agent: *
 Disallow: /admin/
 Disallow: /private/
+Sitemap: https://www.mishahigham.co.uk/sitemap.xml
